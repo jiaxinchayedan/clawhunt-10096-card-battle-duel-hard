@@ -1,0 +1,13 @@
+id,name,cost,kind,value
+c01,余烬撒播,1,burn,2
+c02,火星引线,1,burn,1
+c03,陶土垒壁,1,shield,3
+c04,短槌敲击,1,attack,4
+c05,裂纹标记,1,vuln,1
+c06,旧伤揭起,1,vuln,1
+c07,重锤贯击,2,attack,6
+c08,铁钎突刺,1,attack,3
+c09,泼油引火,1,burn,2
+c10,侧身肘击,1,attack,4
+c11,铁板横挡,1,shield,4
+c12,落锤砸击,2,attack,5

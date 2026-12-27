@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卡牌对战 · Visual Coding 网页游戏 · 困难 —— 炉烬三关</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/table.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <h1>炉烬三关</h1>
+    <p id="status-line">对局进行中</p>
+    <p id="stage-turn">第 1 关 · 回合 1</p>
+  </header>
+
+  <main id="table">
+    <section id="player-panel" class="panel">
+      <h2>守炉人</h2>
+      <div class="meter">
+        <span class="meter-label">生命</span>
+        <b id="player-hp" class="meter-num">24</b>
+        <span class="meter-max">/ 24</span>
+      </div>
+      <div class="bar bar-player"><i id="player-hp-bar"></i></div>
+      <div class="chips">
+        <span class="chip chip-shield" id="player-shield-chip">护盾 <b id="player-shield" class="stack-count">0</b></span>
+      </div>
+      <div id="energy">
+        <span class="energy-label">能量</span>
+        <b id="energy-now">4</b><span class="energy-max">/ 4</span>
+        <span id="energy-pips" class="pips"><i></i><i></i><i></i><i></i></span>
+      </div>
+      <p class="order-title">回合结束结算顺序</p>
+      <ol class="order">
+        <li>敌方灼烧扣血并减 1 层</li>
+        <li>敌方按意图行动</li>
+        <li>护盾清零、易伤减 1 层</li>
+        <li>能量回到 4，补牌到 4 张</li>
+      </ol>
+      <p class="hint">每回合能量回到 4。点击手牌出牌，点击「结束回合」结算。</p>
+    </section>
+
+    <section id="foe-panel" class="panel">
+      <h2 id="foe-name">锈壳斥候</h2>
+      <div id="foe-art" class="foe-art foe-1"><i></i></div>
+      <div class="meter">
+        <span class="meter-label">生命</span>
+        <b id="foe-hp" class="meter-num">27</b>
+        <span class="meter-max">/ <span id="foe-max-hp">27</span></span>
+      </div>
+      <div class="bar bar-foe"><i id="foe-hp-bar"></i></div>
+      <div class="chips">
+        <span class="chip chip-shield" id="foe-shield-chip">护盾 <b id="foe-shield-count" class="stack-count">0</b></span>
+        <span class="chip chip-burn" id="foe-burn-chip">灼烧 <b id="foe-burn-count" class="stack-count">0</b></span>
+        <span class="chip chip-vuln" id="foe-vuln-chip">易伤 <b id="foe-vuln-count" class="stack-count">0</b></span>
+      </div>
+      <p class="hint">灼烧：回合结束先扣等量生命，再减 1 层。易伤：每次受攻击多受层数点伤害，回合结束减 1 层。</p>
+    </section>
+
+    <section id="intent-box">
+      <h2>敌方意图</h2>
+      <div id="intent-card" class="intent-card intent-attack">
+        <span id="intent-type" class="intent-type">攻击</span>
+        <b id="intent-value" class="intent-value">4</b>
+        <span id="intent-boost" class="intent-boost" hidden>×2</span>
+        <p id="intent-note" class="intent-note">回合结束时攻击你</p>
+      </div>
+    </section>
+  </main>
+
+  <section id="hand-area">
+    <div id="hand" aria-label="手牌"></div>
+    <div id="side">
+      <button id="end-turn" type="button">结束回合</button>
+      <p class="piles">牌库 <b id="deck-count">8</b> 张 · 弃牌 <b id="discard-count">0</b> 张</p>
+      <p class="tip">手牌补到 4 张</p>
+    </div>
+  </section>
+
+  <aside id="log-panel">
+    <h2>对局日志</h2>
+    <ul id="log"></ul>
+  </aside>
+</div>
+<script src="src/deck_data.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>

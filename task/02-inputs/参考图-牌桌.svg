@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="炉烬三关牌桌布局参考图">
+  <title>炉烬三关 · 牌桌布局参考图（1280×720）</title>
+  <desc>自绘线框：顶栏、玩家面板、敌方面板、意图牌、手牌区、结束回合按钮与对局日志。成品只以此为布局参考，不加载本图。</desc>
+  <style>
+    text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+    .t { fill: #efe6da; font-size: 14px; }
+    .m { fill: #a8998a; font-size: 12px; }
+    .h { fill: #ffb866; font-size: 15px; font-weight: 700; letter-spacing: 3px; }
+    .n { fill: #efe6da; font-size: 30px; font-weight: 700; }
+    .c { fill: #efe6da; font-size: 16px; font-weight: 700; }
+    .v { font-size: 26px; font-weight: 800; }
+    .tag { fill: #a8998a; font-size: 11px; }
+  </style>
+
+  <rect width="1280" height="720" fill="#14110f"/>
+
+  <!-- 顶栏 -->
+  <rect x="0.5" y="0.5" width="979" height="47" fill="#221c17" stroke="#3d342c"/>
+  <text x="18" y="31" fill="#ffb866" font-size="19" font-weight="700" letter-spacing="6">炉烬三关</text>
+  <rect x="136" y="13" width="88" height="22" rx="11" fill="none" stroke="#3d342c"/>
+  <text x="180" y="29" text-anchor="middle" class="m">对局进行中</text>
+  <text x="962" y="30" text-anchor="end" class="t" letter-spacing="2">第 1 关 · 回合 1</text>
+  <text x="490" y="42" text-anchor="middle" class="tag">顶栏：作品名、状态、关卡与回合</text>
+
+  <!-- 玩家面板 -->
+  <rect x="16.5" y="62.5" width="239" height="413" rx="10" fill="#262019" stroke="#3d342c"/>
+  <text x="32" y="89" class="h">守炉人</text>
+  <text x="32" y="131" class="m">生命</text>
+  <text x="68" y="135" class="n">24</text>
+  <text x="110" y="131" class="m">/ 24</text>
+  <rect x="32" y="152" width="207" height="10" rx="5" fill="#3f9a58"/>
+  <rect x="32" y="176" width="66" height="26" rx="13" fill="#1b1714" stroke="#6fa8dc"/>
+  <text x="44" y="194" class="t">护盾 <tspan font-weight="700">0</tspan></text>
+  <text x="32" y="246" class="m">能量</text>
+  <text x="68" y="249" fill="#8fd0ff" font-size="26" font-weight="700">4</text>
+  <text x="88" y="246" class="m">/ 4</text>
+  <circle cx="128" cy="240" r="7" fill="#4a9be0" stroke="#4a86c2" stroke-width="2"/>
+  <circle cx="148" cy="240" r="7" fill="#4a9be0" stroke="#4a86c2" stroke-width="2"/>
+  <circle cx="168" cy="240" r="7" fill="#4a9be0" stroke="#4a86c2" stroke-width="2"/>
+  <circle cx="188" cy="240" r="7" fill="#4a9be0" stroke="#4a86c2" stroke-width="2"/>
+  <text x="32" y="287" class="m">回合结束结算顺序</text>
+  <text x="32" y="309" class="m">1. 敌方灼烧扣血并减 1 层</text>
+  <text x="32" y="329" class="m">2. 敌方按意图行动</text>
+  <text x="32" y="349" class="m">3. 护盾清零、易伤减 1 层</text>
+  <text x="32" y="369" class="m">4. 能量回到 4，补牌到 4 张</text>
+  <text x="32" y="428" class="m">每回合能量回到 4。点击手牌出牌，</text>
+  <text x="32" y="446" class="m">点击「结束回合」结算。</text>
+  <text x="136" y="466" text-anchor="middle" class="tag">玩家面板</text>
+
+  <!-- 敌方面板 -->
+  <rect x="270.5" y="62.5" width="427" height="413" rx="10" fill="#262019" stroke="#3d342c"/>
+  <text x="286" y="89" class="h">锈壳斥候</text>
+  <rect x="286.5" y="110.5" width="395" height="91" rx="8" fill="#1c1713" stroke="#3d342c"/>
+  <polygon points="484,128 512,128 528,156 512,184 484,184 468,156" fill="#c9743a"/>
+  <circle cx="490" cy="153" r="5" fill="#170f0a"/>
+  <circle cx="506" cy="153" r="5" fill="#170f0a"/>
+  <text x="286" y="236" class="m">生命</text>
+  <text x="322" y="240" class="n">27</text>
+  <text x="364" y="236" class="m">/ 27</text>
+  <rect x="286" y="257" width="395" height="10" rx="5" fill="#c2502f"/>
+  <rect x="286" y="281" width="66" height="26" rx="13" fill="#1b1714" stroke="#6fa8dc"/>
+  <text x="298" y="299" class="t">护盾 <tspan font-weight="700">0</tspan></text>
+  <rect x="360" y="281" width="66" height="26" rx="13" fill="#1b1714" stroke="#f08a3c"/>
+  <text x="372" y="299" class="t">灼烧 <tspan font-weight="700">0</tspan></text>
+  <rect x="434" y="281" width="66" height="26" rx="13" fill="#1b1714" stroke="#a98bd8"/>
+  <text x="446" y="299" class="t">易伤 <tspan font-weight="700">0</tspan></text>
+  <text x="286" y="428" class="m">灼烧：回合结束先扣等量生命，再减 1 层。</text>
+  <text x="286" y="446" class="m">易伤：每次受攻击多受层数点伤害，回合结束减 1 层。</text>
+  <text x="484" y="466" text-anchor="middle" class="tag">敌方面板：生命、护盾、灼烧层数、易伤层数</text>
+
+  <!-- 意图牌 -->
+  <text x="712" y="80" class="m" letter-spacing="3">敌方意图</text>
+  <rect x="711.5" y="92.5" width="249" height="383" rx="12" fill="#2c231b" stroke="#d9534f" stroke-width="2"/>
+  <text x="836" y="238" text-anchor="middle" fill="#d9534f" font-size="22" letter-spacing="8">攻击</text>
+  <text x="836" y="308" text-anchor="middle" fill="#efe6da" font-size="64" font-weight="700">4</text>
+  <text x="836" y="340" text-anchor="middle" class="m">回合结束时攻击你，造成 4 点伤害</text>
+  <rect x="894" y="105" width="54" height="28" rx="14" fill="#d9534f"/>
+  <text x="921" y="125" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">×2</text>
+  <text x="836" y="466" text-anchor="middle" class="tag">意图牌：预告本回合结束时敌方的行动</text>
+
+  <!-- 手牌区 -->
+  <rect x="0.5" y="484.5" width="979" height="235" fill="#191512" stroke="#3d342c"/>
+  <g>
+    <rect x="96.5" y="498.5" width="155" height="203" rx="12" fill="#2a231d" stroke="#5a4a3c" stroke-width="2"/>
+    <circle cx="120" cy="521" r="15" fill="#2f6fb0" stroke="#cfe9ff" stroke-width="2"/>
+    <text x="120" y="527" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">1</text>
+    <text x="142" y="527" class="c">余烬撒播</text>
+    <rect x="108.5" y="540.5" width="131" height="97" rx="8" fill="#1f1915"/>
+    <ellipse cx="174" cy="590" rx="26" ry="40" fill="#f0622a"/>
+    <text x="108" y="676" class="v" fill="#f08a3c">2</text>
+    <rect x="192" y="660" width="48" height="20" rx="10" fill="none" stroke="#f08a3c"/>
+    <text x="216" y="674" text-anchor="middle" fill="#f08a3c" font-size="12">灼烧</text>
+    <text x="108" y="694" class="m">敌方灼烧 +2 层</text>
+  </g>
+  <g>
+    <rect x="266.5" y="498.5" width="155" height="203" rx="12" fill="#2a231d" stroke="#5a4a3c" stroke-width="2"/>
+    <circle cx="290" cy="521" r="15" fill="#2f6fb0" stroke="#cfe9ff" stroke-width="2"/>
+    <text x="290" y="527" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">1</text>
+    <text x="312" y="527" class="c">火星引线</text>
+    <rect x="278.5" y="540.5" width="131" height="97" rx="8" fill="#1f1915"/>
+    <ellipse cx="344" cy="590" rx="22" ry="34" fill="#f0622a"/>
+    <text x="278" y="676" class="v" fill="#f08a3c">1</text>
+    <rect x="362" y="660" width="48" height="20" rx="10" fill="none" stroke="#f08a3c"/>
+    <text x="386" y="674" text-anchor="middle" fill="#f08a3c" font-size="12">灼烧</text>
+    <text x="278" y="694" class="m">敌方灼烧 +1 层</text>
+  </g>
+  <g>
+    <rect x="436.5" y="498.5" width="155" height="203" rx="12" fill="#2a231d" stroke="#5a4a3c" stroke-width="2"/>
+    <circle cx="460" cy="521" r="15" fill="#2f6fb0" stroke="#cfe9ff" stroke-width="2"/>
+    <text x="460" y="527" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">1</text>
+    <text x="482" y="527" class="c">陶土垒壁</text>
+    <rect x="448.5" y="540.5" width="131" height="97" rx="8" fill="#1f1915"/>
+    <path d="M486 556 h52 v34 q0 34 -26 44 q-26 -10 -26 -44 z" fill="#6fa8dc"/>
+    <text x="448" y="676" class="v" fill="#6fa8dc">3</text>
+    <rect x="532" y="660" width="48" height="20" rx="10" fill="none" stroke="#6fa8dc"/>
+    <text x="556" y="674" text-anchor="middle" fill="#6fa8dc" font-size="12">护盾</text>
+    <text x="448" y="694" class="m">获得 3 点护盾</text>
+  </g>
+  <g>
+    <rect x="606.5" y="498.5" width="155" height="203" rx="12" fill="#2a231d" stroke="#5a4a3c" stroke-width="2"/>
+    <circle cx="630" cy="521" r="15" fill="#2f6fb0" stroke="#cfe9ff" stroke-width="2"/>
+    <text x="630" y="527" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">1</text>
+    <text x="652" y="527" class="c">短槌敲击</text>
+    <rect x="618.5" y="540.5" width="131" height="97" rx="8" fill="#1f1915"/>
+    <polygon points="684,550 712,606 692,606 692,628 676,628 676,606 656,606" fill="#e0564a"/>
+    <text x="618" y="676" class="v" fill="#e0564a">4</text>
+    <rect x="702" y="660" width="48" height="20" rx="10" fill="none" stroke="#e0564a"/>
+    <text x="726" y="674" text-anchor="middle" fill="#e0564a" font-size="12">攻击</text>
+    <text x="618" y="694" class="m">造成 4 伤害</text>
+  </g>
+  <rect x="774.5" y="553.5" width="187" height="51" rx="10" fill="#e39a45" stroke="#f0b25a" stroke-width="2"/>
+  <text x="868" y="586" text-anchor="middle" fill="#1c120a" font-size="18" font-weight="700" letter-spacing="4">结束回合</text>
+  <text x="868" y="630" text-anchor="middle" class="m">牌库 8 张 · 弃牌 0 张</text>
+  <text x="868" y="650" text-anchor="middle" class="m">手牌补到 4 张</text>
+  <text x="430" y="714" text-anchor="middle" class="tag">手牌区：4 张手牌（费用、牌名、图形、类型、数值、效果）+ 结束回合按钮 + 牌库与弃牌堆张数</text>
+
+  <!-- 日志 -->
+  <rect x="980.5" y="0.5" width="299" height="719" fill="#191512" stroke="#3d342c"/>
+  <text x="994" y="28" class="m" letter-spacing="3">对局日志</text>
+  <text x="994" y="56" class="m">S1T1 打出 余烬撒播（费用 1）：灼烧 +2，当前 2</text>
+  <text x="994" y="76" class="m">S1T1 打出 火星引线（费用 1）：灼烧 +1，当前 3</text>
+  <text x="994" y="96" class="m">S1T1 打出 陶土垒壁（费用 1）：护盾 +3，当前 3</text>
+  <text x="994" y="116" fill="#efe6da" font-size="12">S1T1 结束回合</text>
+  <text x="994" y="136" class="m">S1T1 灼烧结算：敌方生命 -3，灼烧 3→2</text>
+  <text x="994" y="156" class="m">S1T1 敌方行动：攻击 4 → 护盾抵消 3，玩家生命 -1</text>
+  <text x="994" y="176" class="m">S1T1 护盾清零：0→0；易伤 0→0</text>
+  <text x="994" y="196" class="m">S1T1 补牌：抽到 裂纹标记、旧伤揭起、重锤贯击</text>
+  <text x="1130" y="704" text-anchor="middle" class="tag">日志面板：逐条记录出牌与结算</text>
+</svg>
